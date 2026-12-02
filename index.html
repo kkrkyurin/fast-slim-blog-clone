@@ -2,6 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- [VK-NOINDEX] 검색 색인 제외 — 12/2 규린님 지시. 지우지 말 것 -->
+<meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -57,6 +59,26 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.18;letter-spacing:-.02em;margin:
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-bottom:96px}
 .pair p{font-size:20px;line-height:1.6;margin:0}
 @media (max-width:760px){.hero,.pair{grid-template-columns:1fr;gap:32px}.hero{padding:40px 20px}.pair{padding-bottom:64px}}
+.info{padding-bottom:72px}
+.info h2{font-size:clamp(24px,3.4vw,34px);line-height:1.3;letter-spacing:-.01em;margin:0 0 12px}
+.info .sub,.info .note{color:var(--ash);font-size:14px;margin:0 0 24px}
+.info .note{margin:16px 0 0}
+.core{background:#fff;border:1px solid var(--hair);border-radius:12px;padding:24px;margin-bottom:16px}
+.core-t{font-weight:700;margin:0 0 12px}.core-t b{color:#a8842f}
+.chips,.ing{list-style:none;margin:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--hair);border-radius:999px;padding:6px 14px;font-size:15px}
+.chips span,.ing span{color:var(--ash);font-size:13px;margin-left:6px}
+.ing{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.ing li{padding:12px 0;border-bottom:1px solid var(--hair)}
+.rv{display:block;background:#fff;border:1px solid var(--hair);border-radius:12px;padding:24px;text-decoration:none;color:var(--ink)}
+.rv-who{font-size:13px;color:var(--ash);margin:0 0 8px}
+.rv-t{font-size:19px;font-weight:700;line-height:1.5;margin:0 0 12px}
+.rv-more{font-weight:600;margin:0;border-bottom:1px solid var(--ink);display:inline-block}
+.disc{margin:16px 0 0;font-size:14px;font-weight:700;line-height:1.6;color:#8b1a1a}
+.evt{background:var(--ink);color:var(--bone);border-radius:12px;padding:32px 24px}
+.evt .label{color:var(--gold)}.evt p{margin:0 0 24px}
+@media (max-width:760px){.ing{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -84,6 +106,52 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.18;letter-spacing:-.02em;margin:
   <section class="wrap pair">
     <div class="shot"><img src="a/vk-bottle.webp" width="900" height="1350" alt="벨카르 용기" loading="lazy"></div>
     <p>하루 한 번,<br>나를 위한 루틴.</p>
+  </section>
+  <!-- [VK-PRODUCT-INFO] 검수 랜딩용 제품 안내(원재료·우수회원 후기·후기이벤트). 원재료는 한글표시사항 원문 기준, 효능 표현 없음. 후기 고지문은 항상 표시. 12/2 규린님 지시. 지우지 말 것 -->
+  <section class="wrap info" id="ingredients">
+    <p class="label">Ingredients</p>
+    <h2>벨카르에는 이런 원재료가 들어갔어요</h2>
+    <p class="sub">제품 한글표시사항의 원재료를 그대로 옮겼습니다. 정제 600mg × 30정(18g) · 식품유형 고형차</p>
+    <div class="core">
+      <p class="core-t">Velka Core 2000 <b>27.1%</b></p>
+      <ul class="chips">
+        <li>사프란추출분말 <span>스페인산 사프란</span></li>
+        <li>강황추출물분말 <span>인도산 강황뿌리줄기</span></li>
+        <li>블랙커민 추출물</li>
+        <li>흑후추 추출물</li>
+      </ul>
+    </div>
+    <ul class="ing">
+      <li><b>치커리식이섬유</b><span>벨기에산 치커리뿌리추출물</span></li>
+      <li><b>모로오렌지추출분말</b><span>이탈리아산 모로블러드오렌지</span></li>
+      <li><b>인도매자나무 열매추출물</b></li>
+      <li><b>L-카르니틴 · BCAA</b><span>L-로이신·L-이소로이신·L-발린</span></li>
+      <li><b>22종 혼합유산균</b></li>
+      <li><b>난소화성말토덱스트린 · 시클로덱스트린</b></li>
+      <li><b>비타민미네랄믹스 · 비오틴</b></li>
+    </ul>
+    <p class="note">우유, 대두 함유 · 섭취방법: 1일 1회, 1정 물과 함께</p>
+  </section>
+
+  <section class="wrap info" id="best-review">
+    <p class="label">Best Review</p>
+    <h2>키티감량일기 우수 회원 후기</h2>
+    <a class="rv" href="/review/">
+      <p class="rv-who">지예 님의 후기</p>
+      <p class="rv-t">“안 해본 다이어트가 없던 제가 50일 만에 28kg 감량한 후기”</p>
+      <p class="rv-more">후기 전문 보기 →</p>
+    </a>
+    <p class="disc">본 글은 실제 고객의 제품 사용 후기글로, 광고에 사용되는 조건으로 6개월치의 제품을 보상하였습니다. 본 광고는 공정거래위원회의 관련 법령을 준수함을 네이버가 검토하였습니다. 본 콘텐츠의 광고주는 벨카르코리아, 작성자는 이지예입니다.</p>
+    <p class="note">후기는 개인의 경험이며 결과에는 개인차가 있습니다.</p>
+  </section>
+
+  <section class="wrap info" id="review-event">
+    <div class="evt">
+      <p class="label">Review Event</p>
+      <h2>키티감량일기 후기 이벤트 진행 중</h2>
+      <p>키티감량일기에서는 지금 회원 후기 이벤트를 진행하고 있어요. 벨카르를 드셔본 이야기를 남겨주시면, 우수 후기는 이곳 키티감량일기에 소개됩니다.</p>
+      <a class="btn-buy" href="https://velkar.co.kr/product/detail.html?product_no=13">벨카르 구매하기 →</a>
+    </div>
   </section>
 </main>
 
