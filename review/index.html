@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <!-- [VK-NOINDEX] 검색 색인 제외 — 12/2 규린님 지시. 지우지 말 것 -->
 <meta name="robots" content="noindex, nofollow">
+<!-- [VK-PC-HOME] PC로 /review/ 에 바로 들어오면 블로그 홈(/)부터 보여줌(UTM 그대로). 예외: 네이버 검색광고 클릭값(n_*)이 있는 경우(홈→후기 리다이렉트와 루프 방지)·블로그 안에서 넘어온 경우(홈 「실제 후기 보기」). 모바일은 그대로 후기. 12/7 규린님 지시. 지우지 말 것 -->
+<script>(function(){try{var q=location.search,ua=navigator.userAgent,pc=!/Mobi|Android|iPhone|iPod/i.test(ua)&&window.innerWidth>=768,ref=document.referrer||'';if(pc&&!/[?&](n_media|n_query|n_rank|n_ad_group|n_ad)=/.test(q)&&ref.indexOf('blog.velkar.co.kr')<0){location.replace('/'+q+location.hash);}}catch(e){}})();</script>
 <script>/* [VK-PCDIR] 네이버 광고(n_*) + PC 유입은 블로그 대신 공식몰 상세로 바로 — vk_route=bridge→direct. 모바일·n_ 없는 유입(심사자·GFA·바이럴)은 그대로. 12/3 규린님 */
 (function(){var q=location.search;if(!/[?&](n_media|n_query|n_rank|n_ad_group|n_ad)=/.test(q)||/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent))return;
 q=q.replace(/([?&]vk_route=)bridge(?=&|$)/,'$1direct');location.replace('https://velkar.co.kr/product/detail.html?product_no=13&'+q.slice(1)+location.hash);})();</script>
