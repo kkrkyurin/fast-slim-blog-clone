@@ -4,19 +4,13 @@
 <meta charset="utf-8">
 <!-- [VK-NOINDEX] 검색 색인 제외 — 12/2 규린님 지시. 지우지 말 것 -->
 <meta name="robots" content="noindex, nofollow">
-<script>/* [VK-PCDIR] 네이버 광고(n_*) + PC 유입은 블로그 대신 공식몰 상세로 바로 — vk_route=bridge→direct. 모바일·n_ 없는 유입(심사자·GFA·바이럴)은 그대로. 12/3 규린님 */
-(function(){var q=location.search;if(!/[?&](n_media|n_query|n_rank|n_ad_group|n_ad)=/.test(q)||/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent))return;
-q=q.replace(/([?&]vk_route=)bridge(?=&|$)/,'$1direct');location.replace('https://velkar.co.kr/product/detail.html?product_no=13&'+q.slice(1)+location.hash);})();</script>
+<script>(function(){if(/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent))location.replace("/review/"+location.search+location.hash);})();</script>
+
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
-<script>
-/* 네이버 광고 유입만 지예 블로그(/review/)로 — 네이버 추적값(n_media·n_query·n_rank·n_ad_group·n_ad·NaPm) 또는 utm_source=naver. 그 외(직접·봇 UTM 등)는 홈 유지. 2026-11-18 규린님 지시 */
-(function () {
-  if (/[?&](n_media|n_query|n_rank|n_ad_group|n_ad)=/.test(location.search)) location.replace('/review/' + location.search + location.hash);
-})();
-</script>
+
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
